@@ -1,0 +1,42 @@
+﻿[{
+  "id": "beyza-karabulut",
+  "name": "Beyza Karabulut",
+  "title": "Yönetim Bilişim Sistemleri Öğrencisi",
+  "headline": "Veri, düşünce ve keşif.",
+  "description": "Teknoloji, edebiyat ve insan üzerine düşünen; dünyayı verilerle anlamlandırmaya çalışan bir öğrenciyim.",
+  "language": "tr",
+  "website": "https://beyzakrblt3.github.io",
+  "interests": [
+    "Yapay Zekâ",
+    "Veri Bilimi",
+    "Veri Görselleştirme",
+    "Bilgi Tasarımı",
+    "Edebiyat",
+    "Psikoloji",
+    "Sosyoloji",
+    "Fotoğrafçılık",
+    "Seyahat"
+  ],
+  "education": [
+    {
+      "university": "Düzce Üniversitesi",
+      "department": "Yönetim Bilişim Sistemleri",
+      "status": "Son sınıf öğrencisi"
+    }
+  ],
+  "skills": [],
+  "social": {
+    "github": "https://github.com/beyzakrblt3",
+    "linkedin": null,
+    "instagram": null,
+    "email": null
+  },
+  "assets": {
+    "profileImage": null,
+    "cv": null
+  },
+  "settings": {
+    "aiLabName": "Varoluş 404",
+    "siteVersion": "0.1.0"
+  }
+}]
