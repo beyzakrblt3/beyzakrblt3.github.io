@@ -1,44 +1,62 @@
-﻿{
-  "id": "beyza-karabulut",
+{
   "name": "Beyza Karabulut",
-  "title": "Yönetim Bilişim Sistemleri Öğrencisi",
+  "title": "Yönetim Bilişim Sistemleri & Bilgi Tasarımı",
   "headline": "Veri, düşünce ve keşif.",
   "description": "Teknoloji, edebiyat ve insan üzerine düşünen; dünyayı verilerle anlamlandırmaya çalışan bir öğrenciyim.",
-  "language": "tr",
-  "website": "https://beyzakrblt3.github.io",
+  "education": [
+    {
+      "institution": "Düzce Üniversitesi",
+      "program": "Yönetim Bilişim Sistemleri",
+      "period": "2023–2027 (planlanan)"
+    },
+    {
+      "institution": "Anadolu Üniversitesi",
+      "program": "Veri Görselleştirme ve Bilgi Tasarımı",
+      "period": "2026–devam ediyor"
+    }
+  ],
   "interests": [
-    "Yapay Zekâ",
-    "Veri Bilimi",
-    "Veri Görselleştirme",
-    "Bilgi Tasarımı",
+    "Yapay zekâ",
+    "Veri bilimi",
+    "Bilgi tasarımı",
+    "Pazarlama",
+    "Girişimcilik",
     "Edebiyat",
     "Psikoloji",
     "Sosyoloji",
     "Felsefe",
-    "Fotoğrafçılık",
-    "Seyahat"
+    "Fotoğraf",
+    "Gezi"
   ],
-  "education": [
-    {
-      "university": "Düzce Üniversitesi",
-      "department": "Yönetim Bilişim Sistemleri",
-      "status": "Son sınıf öğrencisi"
-    }
-  ],
-  "skills": [],
   "social": {
     "github": "https://github.com/beyzakrblt3",
-    "linkedin": null,
-    "instagram": null,
-    "1000kitap": null,
+    "linkedin": "https://www.linkedin.com/in/beyza-karabulut-610845285",
+    "instagram": {
+      "professional": {
+        "name": "Beyza Karabulut",
+        "username": "beyzakarabulut.com.tr",
+        "url": "https://www.instagram.com/beyzakarabulut.com.tr/"
+      },
+      "literary": {
+        "name": "Müteferric",
+        "username": "muteferricbk",
+        "url": "https://www.instagram.com/muteferricbk/"
+      }
+    },
+    "1000kitap": "https://1000kitap.com/ByzKarblt",
+    "medium": "https://medium.com/@bkarabulut956",
+    "kaggle": "https://www.kaggle.com/beyzka",
+    "trello": {
+      "username": "beyzakarabulut1",
+      "url": null
+    },
     "email": null
   },
   "assets": {
-    "profileImage": null,
-    "cv": null
+    "profileImage": null
   },
   "settings": {
     "aiLabName": "Varoluş 404",
-    "siteVersion": "0.2.0"
+    "version": "0.3.0"
   }
 }

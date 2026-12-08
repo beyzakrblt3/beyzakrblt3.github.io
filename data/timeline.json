@@ -1,1 +1,50 @@
-﻿[]
+[
+  {
+    "date": "2026-11",
+    "period": "Mayıs–Kasım 2026",
+    "title": "ALCHEMI",
+    "role": "Kurucu ortak ve ürün yöneticisi",
+    "category": "Girişimcilik",
+    "description": "B2B endüstriyel simbiyoz platformu; pazar araştırması, MVP ve ürün yol haritası."
+  },
+  {
+    "date": "2026-09",
+    "period": "Ağustos–Eylül 2026",
+    "title": "SSB Kuantum Algoritma Yarışması",
+    "role": "Bankacılık kategorisi finalistliği · Quantum Nexus",
+    "category": "Yarışma",
+    "description": "Grover ve QAOA yaklaşımları, Qiskit devreleri ve simülasyonları."
+  },
+  {
+    "date": "2026-09",
+    "period": "Ağustos–Eylül 2026",
+    "title": "LC Waikiki",
+    "role": "Mağaza satış ve operasyon personeli",
+    "category": "İş",
+    "description": "Stok takibi, ürün yerleşimi ve müşteri deneyimi."
+  },
+  {
+    "date": "2026-07",
+    "period": "Temmuz 2026",
+    "title": "TEKNOFEST E-Ticaret Datathon",
+    "role": "Model geliştirici · NovaTek",
+    "category": "Yarışma",
+    "description": "Arama sorgusu ve ürün eşleştirme; TF-IDF, LightGBM ve Cross-Encoder."
+  },
+  {
+    "date": "2026-05",
+    "period": "Mart–Mayıs 2026",
+    "title": "LC Waikiki Challengers",
+    "role": "Türkiye ikinciliği",
+    "category": "Yarışma",
+    "description": "Perakende ve e-ticaret odaklı ürün-hizmet konsepti."
+  },
+  {
+    "date": "2026-05",
+    "period": "Şubat–Mayıs 2026",
+    "title": "GODIVA bizz@kampüs",
+    "role": "İlk 10 finalist · TriMind",
+    "category": "Yarışma",
+    "description": "Ürün konsepti, konumlandırma ve 360° iletişim stratejisi."
+  }
+]
