@@ -1,0 +1,5 @@
+import {db,unwrap} from './interaction-client.js';
+export const states={unknown:'Belirtilmedi',unread:'Henüz okumadım',reading:'Okuyorum',completed:'Okudum',planned:'Okuyacağım',abandoned:'Yarım bıraktım'};
+export async function listBooks(publicOnly=true){let rows=[];for(let offset=0;;offset+=500){let q=db.from('books').select('*,contents!books_content_id_fkey!inner(id,title,slug,is_published)').order('content_id').range(offset,offset+499);if(publicOnly)q=q.eq('contents.is_published',true);const part=unwrap(await q);rows.push(...part);if(part.length<500)return rows;}}
+export function coverURL(b){if(b.cover_url){try{const u=new URL(b.cover_url);if(u.protocol==='https:')return u.href;}catch{}}return b.isbn?'https://covers.openlibrary.org/b/isbn/'+encodeURIComponent(b.isbn)+'-L.jpg?default=false':null;}
+export function cover(b,el){const c=el('div',b.contents.title,'library-cover');const url=coverURL(b);if(url){const img=el('img');img.alt=b.contents.title+' kapağı';img.loading='lazy';img.referrerPolicy='no-referrer';img.onerror=()=>img.remove();img.src=url;c.append(img);}return c;}
