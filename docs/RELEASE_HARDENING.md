@@ -1,0 +1,2 @@
+# V1.0 hardening phase 1
+Install patch, remove etkilesim-test.html with git rm, open admin/index.html. Enroll TOTP and verify. Sign out and sign back in; verify again. Only then run sql/016_admin_mfa.sql. Test AAL1 denial and AAL2 success; verify normal anonymous comments still work. Recovery SQL in MFA_RECOVERY.sql.txt restores previous admin predicate, not UI MFA. Keep a backup authenticator. Public buckets remain public; do not upload private material. XSS sanitizer retained; separate runtime checks required. No claim of full security audit.
