@@ -1,0 +1,2 @@
+# Sprint 5.1
+Aranabilir ülke, ülkeye bağlı şehir, çoklu kategori seçimi; özel seçenekler admin RLS tablosunda saklanır. Türkiye 81 il; diğer ülkeler için sınırlı şehir başlangıç listesi ve elle ekleme. Kategoriler mevcut 120 karakterlik virgülle ayrılmış alanda saklanır. Eski rotalar değiştirilmez. Ziyaretçi filtreleri yayınlanmış kayıtlarla sınırlıdır. 013 SQL bir kez uygulanır. Tarayıcı ve gerçek Supabase testleri gerekir.

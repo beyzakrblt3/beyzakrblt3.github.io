@@ -1,0 +1,3 @@
+# Sprint 6 — Galeri
+Install sql/014_gallery.sql once in Supabase SQL Editor. Admin: admin/gallery.html. Public: galeri.html.
+Albums are contents of type photo; interactions attach to the album, not individual pictures. Existing travel options are shared. Photos are resized to max 1600px and JPEG encoded, max 30 per album. Public Storage means draft images are publicly reachable by URL; do not upload private photos. Deleting an album does not delete Storage objects. No original image archive. Test admin authorization, draft visibility, uploads, cover, ordering, filters, lightbox keyboard, comments/reactions, delete, mobile, and RLS before release.

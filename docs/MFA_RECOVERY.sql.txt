@@ -1,0 +1,6 @@
+-- Emergency only: run in SQL Editor as project owner if locked out.
+-- Temporarily removes AAL2 requirement from server; reapply 016 after recovery.
+CREATE OR REPLACE FUNCTION private.is_admin() RETURNS boolean
+LANGUAGE sql STABLE SECURITY DEFINER SET search_path TO '' AS $$
+ SELECT EXISTS (SELECT 1 FROM public.admins WHERE user_id=(SELECT auth.uid()));
+$$;
